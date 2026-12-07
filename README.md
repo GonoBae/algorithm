@@ -1,4 +1,4 @@
-# Algorithm C++ Study
+# Algorithm Study
 
 개인 C++ 알고리즘 풀이 기록입니다. 과거 기록은 연도별로 보존하고, 새 풀이는 `2026/`에 추가합니다.
 
