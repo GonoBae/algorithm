@@ -3,7 +3,7 @@
 매일 한 문제씩 C++로 풀며, 문제 해결 과정과 배운 내용을 기록합니다.
 풀이 코드와 시간·공간 복잡도를 함께 남기고, 막혔던 문제는 다시 도전합니다.
 
-**2026년 12월 · 완료 0 / 24문제**  
+**2026년 12월 · 완료 1 / 24문제**
 C++ · LeetCode · 하루 한 문제
 
 <details>
@@ -16,7 +16,10 @@ C++ · LeetCode · 하루 한 문제
 
 **완료 기준:** Accepted를 받고 풀이를 스스로 설명할 수 있는 상태.
 
-- 풀이는 `2026/leetcode_문제번호_문제이름.cpp` 형식으로 저장합니다.
+- 2026년 풀이는 `2026/leetcode_문제번호_문제이름.cpp` 형식으로 저장합니다.
+- 2027년부터는 `연도/월/leetcode_문제번호_문제이름.cpp` 형식으로 저장합니다. 예: `2027/01/leetcode_0001_two_sum.cpp`.
+- 월 폴더는 `01`~`12`로 표기하고, 필요한 달에 생성합니다. 알고리즘 분류는 연도별 README에 기록합니다.
+- 루트 README와 연도별 README를 관리하며, 월별 README는 따로 만들지 않습니다.
 - 완료한 문제는 예정 목록에서 빼고 **이번 달 풀이 기록 맨 위**로 옮깁니다.
 - 풀이 기록은 **날짜·문제·난이도·상태·코드** 순서로 작성하고, 월별 완료 수와 예정 문제 수를 갱신합니다.
 - 새 달이 시작되면 지난달 풀이 기록은 접어 보관하고, 새 달 기록을 맨 위에 펼쳐 둡니다.
@@ -29,16 +32,15 @@ C++ · LeetCode · 하루 한 문제
 ## 이번 달 계획
 
 <details open>
-<summary><strong>2026년 12월 · 예정 문제 24개</strong></summary>
+<summary><strong>2026년 12월 · 예정 문제 23개</strong></summary>
 
-12/08~12/31 · Easy 17문제 · Medium 7문제  
+남은 일정 12/09~12/31 · Easy 16문제 · Medium 7문제
 가까운 날짜순으로 풀고, 완료한 문제는 아래의 풀이 기록에 최신순으로 남깁니다.
 
 ⬜ 예정 · 🔁 재도전
 
 | 날짜 | 문제 | 난이도 | 상태 |
 |---|---|---|---|
-| 12/08 (화) | [1. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | ⬜ |
 | 12/09 (수) | [217. Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | ⬜ |
 | 12/10 (목) | [242. Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | ⬜ |
 | 12/11 (금) | [49. Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | ⬜ |
@@ -70,7 +72,11 @@ C++ · LeetCode · 하루 한 문제
 <details open>
 <summary><strong>2026년 12월 · 풀이 기록</strong></summary>
 
-아직 이번 달에 완료한 문제는 없습니다.
+| 날짜 | 문제 | 난이도 | 상태 | 코드 |
+|---|---|---|---|---|
+| 12/08 (화) | [1. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | ✅ 완료 · 힌트 참고 | [C++](2026/leetcode_0001_two_sum.cpp) |
+
+**배운 점:** 해시 조회 후 현재 원소를 저장해 같은 원소의 중복 사용을 방지했습니다. 평균 시간 복잡도는 `O(n)`, 추가 공간 복잡도는 `O(n)`입니다.
 
 </details>
 
@@ -81,6 +87,7 @@ C++ · LeetCode · 하루 한 문제
 
 | 날짜 | 문제 | 풀이 상태 / 코드 |
 |---|---|---|
+| 2026.12.08 | [LeetCode - Two Sum](https://leetcode.com/problems/two-sum/) | [:heavy_check_mark:](2026/leetcode_0001_two_sum.cpp) |
 | 2026.09.08 | [프로그래머스 - 완주하지 못한 선수](https://school.programmers.co.kr/learn/courses/30/lessons/42576) | [:heavy_check_mark:](2026/42576_unfinished_participant.cpp) |
 
 [2026 풀이 목록](2026/)
