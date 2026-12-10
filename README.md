@@ -3,7 +3,7 @@
 매일 한 문제씩 C++로 풀며, 문제 해결 과정과 배운 내용을 기록합니다.
 풀이 코드와 시간·공간 복잡도를 함께 남기고, 막혔던 문제는 다시 도전합니다.
 
-**2026년 12월 · 완료 2 / 24문제**
+**2026년 12월 · 완료 3 / 24문제**
 C++ · LeetCode · 하루 한 문제
 
 <details>
@@ -32,16 +32,15 @@ C++ · LeetCode · 하루 한 문제
 ## 이번 달 계획
 
 <details open>
-<summary><strong>2026년 12월 · 예정 문제 22개</strong></summary>
+<summary><strong>2026년 12월 · 예정 문제 21개</strong></summary>
 
-남은 일정 12/10~12/31 · Easy 15문제 · Medium 7문제
+남은 일정 12/11~12/31 · Easy 14문제 · Medium 7문제
 가까운 날짜순으로 풀고, 완료한 문제는 아래의 풀이 기록에 최신순으로 남깁니다.
 
 ⬜ 예정 · 🔁 재도전
 
 | 날짜 | 문제 | 난이도 | 상태 |
 |---|---|---|---|
-| 12/10 (목) | [242. Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | ⬜ |
 | 12/11 (금) | [49. Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | ⬜ |
 | 12/12 (토) | [125. Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | ⬜ |
 | 12/13 (일) | [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | ⬜ |
@@ -73,11 +72,13 @@ C++ · LeetCode · 하루 한 문제
 
 | 날짜 | 문제 | 난이도 | 상태 | 코드 |
 |---|---|---|---|---|
+| 12/10 (목) | [242. Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | ✅ 완료 · 배열 풀이 참고 | [C++](2026/leetcode_0242_valid_anagram.cpp) |
 | 12/09 (수) | [217. Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | ✅ 완료 | [C++](2026/leetcode_0217_contains_duplicate.cpp) |
 | 12/08 (화) | [1. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | ✅ 완료 · 힌트 참고 | [C++](2026/leetcode_0001_two_sum.cpp) |
 
 **배운 점**
 
+- **Valid Anagram** — 첫 문자열에서 더한 글자별 횟수를 두 번째 문자열에서 뺐습니다. 영어 소문자는 26종이므로 `unordered_map`과 26칸 배열 모두 빈도 저장에 `O(1)` 공간을 씁니다.
 - **Contains Duplicate** — `unordered_set`에 이미 있는 값인지 `find()`로 확인했습니다. `insert()`의 반환값 중 `.second`로도 새로 삽입했는지 알 수 있습니다.
 - **Two Sum** — 해시 조회 후 현재 원소를 저장해 같은 원소의 중복 사용을 방지했습니다. 평균 시간 복잡도는 `O(n)`, 추가 공간 복잡도는 `O(n)`입니다.
 
@@ -90,6 +91,7 @@ C++ · LeetCode · 하루 한 문제
 
 | 날짜 | 문제 | 풀이 상태 / 코드 |
 |---|---|---|
+| 2026.12.10 | [LeetCode - Valid Anagram](https://leetcode.com/problems/valid-anagram/) | [:heavy_check_mark:](2026/leetcode_0242_valid_anagram.cpp) |
 | 2026.12.09 | [LeetCode - Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | [:heavy_check_mark:](2026/leetcode_0217_contains_duplicate.cpp) |
 | 2026.12.08 | [LeetCode - Two Sum](https://leetcode.com/problems/two-sum/) | [:heavy_check_mark:](2026/leetcode_0001_two_sum.cpp) |
 | 2026.09.08 | [프로그래머스 - 완주하지 못한 선수](https://school.programmers.co.kr/learn/courses/30/lessons/42576) | [:heavy_check_mark:](2026/42576_unfinished_participant.cpp) |

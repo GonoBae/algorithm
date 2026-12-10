@@ -4,6 +4,7 @@
 
 | 날짜 | 문제 | 분류 | 시간 복잡도 | 풀이 상태 / 코드 |
 |---|---|---|---|---|
+| 2026.12.10 | [LeetCode - Valid Anagram](https://leetcode.com/problems/valid-anagram/) | 문자열 빈도 · `unordered_map` / 26칸 배열 | `O(n + m)` (두 문자열의 길이) | [:heavy_check_mark:](leetcode_0242_valid_anagram.cpp) · 배열 풀이 참고 |
 | 2026.12.09 | [LeetCode - Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | 배열 · 해시 / `unordered_set` | 평균 `O(n)` | [:heavy_check_mark:](leetcode_0217_contains_duplicate.cpp) |
 | 2026.12.08 | [LeetCode - Two Sum](https://leetcode.com/problems/two-sum/) | 배열 · 해시 / `unordered_map` | 평균 `O(n)` | [:heavy_check_mark:](leetcode_0001_two_sum.cpp) · 힌트 참고 |
 | 2026.09.08 | [프로그래머스 - 완주하지 못한 선수](https://school.programmers.co.kr/learn/courses/30/lessons/42576) | 해시 / `unordered_map` | 평균 `O(n)` | [:heavy_check_mark:](42576_unfinished_participant.cpp) |
