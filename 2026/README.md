@@ -4,6 +4,7 @@
 
 | 날짜 | 문제 | 분류 | 시간 복잡도 | 풀이 상태 / 코드 |
 |---|---|---|---|---|
+| 2026.12.12 | [LeetCode - Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | 문자열 전처리 · 양끝 비교 | `O(n)` (문자열 길이) | [:heavy_check_mark:](leetcode_0125_valid_palindrome.cpp) |
 | 2026.12.11 | [LeetCode - Group Anagrams](https://leetcode.com/problems/group-anagrams/) | 문자열 정렬 · `unordered_map` | 평균 `O(n × k log k)` (단어 수 n, 최대 단어 길이 k) | [:heavy_check_mark:](leetcode_0049_group_anagrams.cpp) |
 | 2026.12.10 | [LeetCode - Valid Anagram](https://leetcode.com/problems/valid-anagram/) | 문자열 빈도 · `unordered_map` / 26칸 배열 | `O(n + m)` (두 문자열의 길이) | [:heavy_check_mark:](leetcode_0242_valid_anagram.cpp) · 배열 풀이 참고 |
 | 2026.12.09 | [LeetCode - Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | 배열 · 해시 / `unordered_set` | 평균 `O(n)` | [:heavy_check_mark:](leetcode_0217_contains_duplicate.cpp) |
