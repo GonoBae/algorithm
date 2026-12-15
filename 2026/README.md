@@ -4,6 +4,7 @@
 
 | 날짜 | 문제 | 분류 | 시간 복잡도 | 풀이 상태 / 코드 |
 |---|---|---|---|---|
+| 2026.12.15 | [LeetCode - Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | 배열 · 그리디 | `O(n)` (배열 길이) | [:heavy_check_mark:](leetcode_0121_best_time_to_buy_and_sell_stock.cpp) |
 | 2026.12.14 | [LeetCode - Two Sum II](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | 정렬된 배열 · 투 포인터 | `O(n)` (배열 길이) | [:heavy_check_mark:](leetcode_0167_two_sum_ii.cpp) · 힌트 참고 |
 | 2026.12.13 | [LeetCode - Move Zeroes](https://leetcode.com/problems/move-zeroes/) | 배열 · 투 포인터 | `O(n)` (배열 길이) | [:heavy_check_mark:](leetcode_0283_move_zeroes.cpp) · 풀이 참고 |
 | 2026.12.12 | [LeetCode - Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | 문자열 전처리 · 양끝 비교 | `O(n)` (문자열 길이) | [:heavy_check_mark:](leetcode_0125_valid_palindrome.cpp) |

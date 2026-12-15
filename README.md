@@ -3,7 +3,7 @@
 매일 한 문제씩 C++로 풀며, 문제 해결 과정과 배운 내용을 기록합니다.
 풀이 코드와 시간·공간 복잡도를 함께 남기고, 막혔던 문제는 다시 도전합니다.
 
-**2026년 12월 · 완료 7 / 24문제**
+**2026년 12월 · 완료 8 / 24문제**
 C++ · LeetCode · 하루 한 문제
 
 <details>
@@ -32,16 +32,15 @@ C++ · LeetCode · 하루 한 문제
 ## 이번 달 계획
 
 <details open>
-<summary><strong>2026년 12월 · 예정 문제 17개</strong></summary>
+<summary><strong>2026년 12월 · 예정 문제 16개</strong></summary>
 
-남은 일정 12/15~12/31 · Easy 12문제 · Medium 5문제
+남은 일정 12/16~12/31 · Easy 11문제 · Medium 5문제
 가까운 날짜순으로 풀고, 완료한 문제는 아래의 풀이 기록에 최신순으로 남깁니다.
 
 ⬜ 예정 · 🔁 재도전
 
 | 날짜 | 문제 | 난이도 | 상태 |
 |---|---|---|---|
-| 12/15 (화) | [121. Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | ⬜ |
 | 12/16 (수) | [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | ⬜ |
 | 12/17 (목) | [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | ⬜ |
 | 12/18 (금) | [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | ⬜ |
@@ -68,6 +67,7 @@ C++ · LeetCode · 하루 한 문제
 
 | 날짜 | 문제 | 난이도 | 상태 | 코드 |
 |---|---|---|---|---|
+| 12/15 (화) | [121. Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | ✅ | [C++](2026/leetcode_0121_best_time_to_buy_and_sell_stock.cpp) |
 | 12/14 (월) | [167. Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | ✅ · 힌트 참고 | [C++](2026/leetcode_0167_two_sum_ii.cpp) |
 | 12/13 (일) | [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | ✅ · 풀이 참고 | [C++](2026/leetcode_0283_move_zeroes.cpp) |
 | 12/12 (토) | [125. Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | ✅ | [C++](2026/leetcode_0125_valid_palindrome.cpp) |
@@ -78,6 +78,7 @@ C++ · LeetCode · 하루 한 문제
 
 **배운 점**
 
+- **Best Time to Buy and Sell Stock** — 매일 그날까지의 최저가를 `min`으로 갱신하고, 현재 가격에서 최저가를 뺀 값과 기존 최대 수익 중 큰 값을 `max`로 저장했습니다. 배열을 한 번만 순회하므로 시간은 `O(n)`, 추가 공간은 `O(1)`입니다.
 - **Two Sum II** — 정렬된 배열에서 양끝의 합이 목표보다 작으면 왼쪽 값은 남은 최댓값과 더해도 부족합니다. 그래서 합이 작으면 왼쪽을, 크면 오른쪽을 한 칸씩 안쪽으로 옮겼습니다. 시간 복잡도는 `O(n)`이고, 해시 풀이에서 `O(n)`이던 추가 공간을 `O(1)`로 줄였습니다.
 - **Move Zeroes** — `fast`로 배열을 훑으며 0이 아닌 값을 발견할 때마다 `slow` 위치로 옮겼습니다. 교환 직전에 두 인덱스가 같으면 자기 자신과 바꾸고, `slow < fast`이면 `nums[slow]`는 항상 0입니다. 원래 순서를 유지하며 시간 `O(n)`, 추가 공간 `O(1)`로 처리했습니다.
 - **Valid Palindrome** — 영문·숫자만 소문자로 모은 뒤 양끝의 문자를 절반까지 비교했습니다. 연속된 두 반복문은 전체 `O(n)` 시간이고, `clean` 문자열에 `O(n)` 공간을 사용합니다. 원본에서 비교하는 투 포인터 방식은 비교 로직의 추가 공간을 `O(1)`로 줄일 수 있음을 학습했습니다.
@@ -95,6 +96,7 @@ C++ · LeetCode · 하루 한 문제
 
 | 날짜 | 문제 | 풀이 상태 / 코드 |
 |---|---|---|
+| 2026.12.15 | [LeetCode - Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | [:heavy_check_mark:](2026/leetcode_0121_best_time_to_buy_and_sell_stock.cpp) |
 | 2026.12.14 | [LeetCode - Two Sum II](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | [:heavy_check_mark:](2026/leetcode_0167_two_sum_ii.cpp) |
 | 2026.12.13 | [LeetCode - Move Zeroes](https://leetcode.com/problems/move-zeroes/) | [:heavy_check_mark:](2026/leetcode_0283_move_zeroes.cpp) |
 | 2026.12.12 | [LeetCode - Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | [:heavy_check_mark:](2026/leetcode_0125_valid_palindrome.cpp) |
