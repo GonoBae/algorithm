@@ -3,7 +3,7 @@
 매일 한 문제씩 C++로 풀며, 문제 해결 과정과 배운 내용을 기록합니다.
 풀이 코드와 시간·공간 복잡도를 함께 남기고, 막혔던 문제는 다시 도전합니다.
 
-**2026년 12월 · 완료 11 / 24문제**
+**2026년 12월 · 완료 15 / 24문제**
 C++ · LeetCode · 하루 한 문제
 
 <details>
@@ -20,11 +20,11 @@ C++ · LeetCode · 하루 한 문제
 - 2027년부터는 `연도/월/leetcode_문제번호_문제이름.cpp` 형식으로 저장합니다. 예: `2027/01/leetcode_0001_two_sum.cpp`.
 - 월 폴더는 `01`~`12`로 표기하고, 필요한 달에 생성합니다. 알고리즘 분류는 연도별 README에 기록합니다.
 - 루트 README와 연도별 README를 관리하며, 월별 README는 따로 만들지 않습니다.
-- 완료한 문제는 예정 목록에서 빼고 **이번 달 풀이 기록 맨 위**로 옮깁니다.
+- 완료한 문제는 예정 목록에서 빼고 원래 계획일을 기준으로 풀이 기록에 최신순으로 정리합니다.
 - 풀이 기록은 **날짜·문제·난이도·상태·코드** 순서로 작성하고, 월별 완료 수와 예정 문제 수를 갱신합니다.
 - 새 달이 시작되면 지난달 풀이 기록은 접어 보관하고, 새 달 기록을 맨 위에 펼쳐 둡니다.
 - 해설을 참고했다면 코드 상단에 참고 여부를 남깁니다.
-- 하루에 끝내지 못한 문제는 `🔁 재도전`으로 남기고 다음 날 이어 풉니다. 다시 푼 날에 맞춰 날짜를 갱신합니다.
+- 하루에 끝내지 못한 문제는 `🔁 재도전`으로 남기고 다음 날 이어 풉니다. 다시 풀어도 원래 계획일을 유지합니다.
 - 커밋 메시지는 `2026-12-08 LeetCode Two Sum 풀이 및 해시 복습`처럼 날짜와 공부 내용을 담습니다.
 
 </details>
@@ -32,21 +32,17 @@ C++ · LeetCode · 하루 한 문제
 ## 이번 달 계획
 
 <details open>
-<summary><strong>2026년 12월 · 예정 문제 13개</strong></summary>
+<summary><strong>2026년 12월 · 예정 문제 9개</strong></summary>
 
-남은 일정 12/19~12/31 · Easy 9문제 · Medium 4문제
-가까운 날짜순으로 풀고, 완료한 문제는 아래의 풀이 기록에 최신순으로 남깁니다.
+남은 일정 12/19, 12/24~12/31 · Easy 5문제 · Medium 4문제
+풀이 기록은 계획일 기준으로 정리합니다. 12월 24일 기준으로 밀린 문제는 12월 19일의 739번 한 문제이며, 오늘 풀 문제는 104번입니다.
 
-⬜ 예정 · 🔁 재도전
+⏳ 밀림 · 📌 오늘 · ⬜ 예정 · 🔁 재도전
 
 | 날짜 | 문제 | 난이도 | 상태 |
 |---|---|---|---|
-| 12/19 (토) | [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | ⬜ |
-| 12/20 (일) | [704. Binary Search](https://leetcode.com/problems/binary-search/) | Easy | ⬜ |
-| 12/21 (월) | [35. Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | ⬜ |
-| 12/22 (화) | [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | ⬜ |
-| 12/23 (수) | [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | ⬜ |
-| 12/24 (목) | [104. Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | ⬜ |
+| 12/19 (토) | [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | ⏳ |
+| 12/24 (목) | [104. Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | 📌 |
 | 12/25 (금) | [226. Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | ⬜ |
 | 12/26 (토) | [102. Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Medium | ⬜ |
 | 12/27 (일) | [733. Flood Fill](https://leetcode.com/problems/flood-fill/) | Easy | ⬜ |
@@ -62,11 +58,15 @@ C++ · LeetCode · 하루 한 문제
 <details open>
 <summary><strong>2026년 12월 · 풀이 기록</strong></summary>
 
-| 날짜 | 문제 | 난이도 | 상태 | 코드 |
+| 계획일 | 문제 | 난이도 | 상태 | 코드 |
 |---|---|---|---|---|
+| 12/23 (수) | [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | ✅ · 힌트 참고 | [C++](2026/leetcode_0021_merge_two_sorted_lists.cpp) |
+| 12/22 (화) | [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | ✅ · 힌트 참고 | [C++](2026/leetcode_0206_reverse_linked_list.cpp) |
+| 12/21 (월) | [35. Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | ✅ · 힌트 참고 | [C++](2026/leetcode_0035_search_insert_position.cpp) |
+| 12/20 (일) | [704. Binary Search](https://leetcode.com/problems/binary-search/) | Easy | ✅ · 힌트 참고 | [C++](2026/leetcode_0704_binary_search.cpp) |
 | 12/18 (금) | [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | ✅ · 힌트 참고 | [C++](2026/leetcode_0232_implement_queue_using_stacks.cpp) |
-| 12/18 (금) | [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | ✅ | [C++](2026/leetcode_0020_valid_parentheses.cpp) |
-| 12/18 (금) | [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | ✅ · 힌트 참고 | [C++](2026/leetcode_0003_longest_substring_without_repeating_characters.cpp) |
+| 12/17 (목) | [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | ✅ | [C++](2026/leetcode_0020_valid_parentheses.cpp) |
+| 12/16 (수) | [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | ✅ · 힌트 참고 | [C++](2026/leetcode_0003_longest_substring_without_repeating_characters.cpp) |
 | 12/15 (화) | [121. Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | ✅ | [C++](2026/leetcode_0121_best_time_to_buy_and_sell_stock.cpp) |
 | 12/14 (월) | [167. Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | ✅ · 힌트 참고 | [C++](2026/leetcode_0167_two_sum_ii.cpp) |
 | 12/13 (일) | [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | ✅ · 풀이 참고 | [C++](2026/leetcode_0283_move_zeroes.cpp) |
@@ -78,6 +78,10 @@ C++ · LeetCode · 하루 한 문제
 
 **배운 점**
 
+- **Merge Two Sorted Lists** — 두 리스트에서 값이 작은 노드를 차례로 연결하고 한쪽이 끝나면 남은 리스트를 통째로 연결했습니다. 두 리스트의 길이가 각각 n, m일 때 최악의 시간은 `O(n + m)`입니다. 기존 노드를 재사용하고 더미 노드 하나와 일정한 수의 포인터만 쓰므로 추가 공간은 `O(1)`입니다.
+- **Reverse Linked List** — 다음 노드의 주소를 먼저 저장한 뒤 현재 노드의 연결을 뒤집었습니다. `cur->next`를 바꿔도 `cur`은 같은 노드를 가리키므로, 이동 전에 그 주소를 `prev`에 저장했습니다. 시간은 `O(n)`, 추가 공간은 `O(1)`입니다.
+- **Search Insert Position** — 목표값을 찾지 못한 채 탐색이 끝나면 `left` 앞의 값은 모두 목표값보다 작습니다. 따라서 `left`가 정렬 순서를 유지할 수 있는 삽입 위치입니다.
+- **Binary Search** — `left == right`일 때도 원소가 하나 남아 있어 검사해야 합니다. 비교한 `mid`를 다음 범위에서 제외해 매번 탐색 범위를 절반으로 줄였습니다. 시간은 `O(log n)`, 추가 공간은 `O(1)`입니다.
 - **Implement Queue using Stacks** — 출력 스택이 비었을 때만 입력 스택의 원소를 모두 옮겨 먼저 들어온 값을 먼저 꺼냈습니다. 각 원소는 최대 한 번 옮기므로 연산당 분할 상환 시간은 `O(1)`, 전체 저장 공간은 `O(n)`입니다.
 - **Valid Parentheses** — 닫는 괄호를 만나면 스택이 비었는지 먼저 확인하고 가장 최근에 연 괄호와 짝을 맞췄습니다. 문자열을 끝까지 읽은 뒤에도 스택에 괄호가 남으면 올바른 짝이 아닙니다.
 - **Longest Substring Without Repeating Characters** — 중복 문자가 나오면 이전에 같은 문자가 나온 위치까지만 지웠습니다. 매번 새 문자를 붙인 직후 최대 길이를 갱신해 마지막 구간도 비교했습니다.
@@ -99,9 +103,13 @@ C++ · LeetCode · 하루 한 문제
 
 | 날짜 | 문제 | 풀이 상태 / 코드 |
 |---|---|---|
+| 2026.12.23 | [LeetCode - Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | [:heavy_check_mark:](2026/leetcode_0021_merge_two_sorted_lists.cpp) |
+| 2026.12.22 | [LeetCode - Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | [:heavy_check_mark:](2026/leetcode_0206_reverse_linked_list.cpp) |
+| 2026.12.21 | [LeetCode - Search Insert Position](https://leetcode.com/problems/search-insert-position/) | [:heavy_check_mark:](2026/leetcode_0035_search_insert_position.cpp) |
+| 2026.12.20 | [LeetCode - Binary Search](https://leetcode.com/problems/binary-search/) | [:heavy_check_mark:](2026/leetcode_0704_binary_search.cpp) |
 | 2026.12.18 | [LeetCode - Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | [:heavy_check_mark:](2026/leetcode_0232_implement_queue_using_stacks.cpp) |
-| 2026.12.18 | [LeetCode - Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | [:heavy_check_mark:](2026/leetcode_0020_valid_parentheses.cpp) |
-| 2026.12.18 | [LeetCode - Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | [:heavy_check_mark:](2026/leetcode_0003_longest_substring_without_repeating_characters.cpp) |
+| 2026.12.17 | [LeetCode - Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | [:heavy_check_mark:](2026/leetcode_0020_valid_parentheses.cpp) |
+| 2026.12.16 | [LeetCode - Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | [:heavy_check_mark:](2026/leetcode_0003_longest_substring_without_repeating_characters.cpp) |
 | 2026.12.15 | [LeetCode - Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | [:heavy_check_mark:](2026/leetcode_0121_best_time_to_buy_and_sell_stock.cpp) |
 | 2026.12.14 | [LeetCode - Two Sum II](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | [:heavy_check_mark:](2026/leetcode_0167_two_sum_ii.cpp) |
 | 2026.12.13 | [LeetCode - Move Zeroes](https://leetcode.com/problems/move-zeroes/) | [:heavy_check_mark:](2026/leetcode_0283_move_zeroes.cpp) |
