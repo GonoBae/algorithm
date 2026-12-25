@@ -3,7 +3,7 @@
 매일 한 문제씩 C++로 풀며, 문제 해결 과정과 배운 내용을 기록합니다.
 풀이 코드와 시간·공간 복잡도를 함께 남기고, 막혔던 문제는 다시 도전합니다.
 
-**2026년 12월 · 완료 15 / 24문제**
+**2026년 12월 · 완료 17 / 24문제**
 C++ · LeetCode · 하루 한 문제
 
 <details>
@@ -32,18 +32,16 @@ C++ · LeetCode · 하루 한 문제
 ## 이번 달 계획
 
 <details open>
-<summary><strong>2026년 12월 · 예정 문제 9개</strong></summary>
+<summary><strong>2026년 12월 · 예정 문제 7개</strong></summary>
 
-남은 일정 12/19, 12/24~12/31 · Easy 5문제 · Medium 4문제
-풀이 기록은 계획일 기준으로 정리합니다. 12월 24일 기준으로 밀린 문제는 12월 19일의 739번 한 문제이며, 오늘 풀 문제는 104번입니다.
+남은 일정 12/19, 12/26~12/31 · Easy 3문제 · Medium 4문제
+풀이 기록은 계획일 기준으로 정리합니다. 12월 25일 기준으로 밀린 문제는 12월 19일에 예정했던 739번 한 문제입니다.
 
 ⏳ 밀림 · 📌 오늘 · ⬜ 예정 · 🔁 재도전
 
 | 날짜 | 문제 | 난이도 | 상태 |
 |---|---|---|---|
 | 12/19 (토) | [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | ⏳ |
-| 12/24 (목) | [104. Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | 📌 |
-| 12/25 (금) | [226. Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | ⬜ |
 | 12/26 (토) | [102. Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Medium | ⬜ |
 | 12/27 (일) | [733. Flood Fill](https://leetcode.com/problems/flood-fill/) | Easy | ⬜ |
 | 12/28 (월) | [200. Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | ⬜ |
@@ -60,6 +58,8 @@ C++ · LeetCode · 하루 한 문제
 
 | 계획일 | 문제 | 난이도 | 상태 | 코드 |
 |---|---|---|---|---|
+| 12/25 (금) | [226. Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | ✅ · 힌트 참고 | [C++](2026/leetcode_0226_invert_binary_tree.cpp) |
+| 12/24 (목) | [104. Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | ✅ · 힌트 참고 | [C++](2026/leetcode_0104_maximum_depth_of_binary_tree.cpp) |
 | 12/23 (수) | [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | ✅ · 힌트 참고 | [C++](2026/leetcode_0021_merge_two_sorted_lists.cpp) |
 | 12/22 (화) | [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | ✅ · 힌트 참고 | [C++](2026/leetcode_0206_reverse_linked_list.cpp) |
 | 12/21 (월) | [35. Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | ✅ · 힌트 참고 | [C++](2026/leetcode_0035_search_insert_position.cpp) |
@@ -78,6 +78,8 @@ C++ · LeetCode · 하루 한 문제
 
 **배운 점**
 
+- **Invert Binary Tree** — 양쪽 서브트리를 재귀로 뒤집은 뒤, 오른쪽 서브트리를 왼쪽에, 왼쪽 서브트리를 오른쪽에 연결했습니다. 각 노드를 한 번씩 방문하므로 시간은 `O(n)`이고, 재귀 호출 스택에 트리 높이 h만큼의 추가 공간 `O(h)`가 필요합니다.
+- **Maximum Depth of Binary Tree** — 빈 트리의 깊이는 0입니다. 왼쪽과 오른쪽 서브트리의 깊이 중 큰 값에 현재 노드 한 개를 더했습니다. 각 노드를 한 번씩 방문하므로 시간은 `O(n)`입니다. 재귀 호출 스택은 트리 높이 h에 따라 `O(h)`의 공간을 쓰며, 한쪽으로 치우치면 최악의 경우 `O(n)`입니다.
 - **Merge Two Sorted Lists** — 두 리스트에서 값이 작은 노드를 차례로 연결하고 한쪽이 끝나면 남은 리스트를 통째로 연결했습니다. 두 리스트의 길이가 각각 n, m일 때 최악의 시간은 `O(n + m)`입니다. 기존 노드를 재사용하고 더미 노드 하나와 일정한 수의 포인터만 쓰므로 추가 공간은 `O(1)`입니다.
 - **Reverse Linked List** — 다음 노드의 주소를 먼저 저장한 뒤 현재 노드의 연결을 뒤집었습니다. `cur->next`를 바꿔도 `cur`은 같은 노드를 가리키므로, 이동 전에 그 주소를 `prev`에 저장했습니다. 시간은 `O(n)`, 추가 공간은 `O(1)`입니다.
 - **Search Insert Position** — 목표값을 찾지 못한 채 탐색이 끝나면 `left` 앞의 값은 모두 목표값보다 작습니다. 따라서 `left`가 정렬 순서를 유지할 수 있는 삽입 위치입니다.
@@ -103,6 +105,8 @@ C++ · LeetCode · 하루 한 문제
 
 | 날짜 | 문제 | 풀이 상태 / 코드 |
 |---|---|---|
+| 2026.12.25 | [LeetCode - Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | [:heavy_check_mark:](2026/leetcode_0226_invert_binary_tree.cpp) |
+| 2026.12.24 | [LeetCode - Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | [:heavy_check_mark:](2026/leetcode_0104_maximum_depth_of_binary_tree.cpp) |
 | 2026.12.23 | [LeetCode - Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | [:heavy_check_mark:](2026/leetcode_0021_merge_two_sorted_lists.cpp) |
 | 2026.12.22 | [LeetCode - Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | [:heavy_check_mark:](2026/leetcode_0206_reverse_linked_list.cpp) |
 | 2026.12.21 | [LeetCode - Search Insert Position](https://leetcode.com/problems/search-insert-position/) | [:heavy_check_mark:](2026/leetcode_0035_search_insert_position.cpp) |

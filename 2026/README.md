@@ -4,6 +4,8 @@
 
 | 날짜 | 문제 | 분류 | 시간 복잡도 | 풀이 상태 / 코드 |
 |---|---|---|---|---|
+| 2026.12.25 | [LeetCode - Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | 이진 트리 · 재귀 DFS | `O(n)` | [:heavy_check_mark:](leetcode_0226_invert_binary_tree.cpp) · 힌트 참고 |
+| 2026.12.24 | [LeetCode - Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | 이진 트리 · 재귀 DFS | `O(n)` | [:heavy_check_mark:](leetcode_0104_maximum_depth_of_binary_tree.cpp) · 힌트 참고 |
 | 2026.12.23 | [LeetCode - Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | 단일 연결 리스트 · 더미 노드 | `O(n + m)` | [:heavy_check_mark:](leetcode_0021_merge_two_sorted_lists.cpp) · 힌트 참고 |
 | 2026.12.22 | [LeetCode - Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | 단일 연결 리스트 · 포인터 | `O(n)` | [:heavy_check_mark:](leetcode_0206_reverse_linked_list.cpp) · 힌트 참고 |
 | 2026.12.21 | [LeetCode - Search Insert Position](https://leetcode.com/problems/search-insert-position/) | 이진 탐색 · 삽입 위치 | `O(log n)` | [:heavy_check_mark:](leetcode_0035_search_insert_position.cpp) · 힌트 참고 |
